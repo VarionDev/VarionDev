@@ -56,8 +56,10 @@
 
 
 <div align="center">
-  <img height="180" src="https://denvercoder1-github-readme-stats.vercel.app/api?username=VarionDev&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="180" src="https://denvercoder1-github-readme-stats.vercel.app/api/top-langs/?username=VarionDev&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img width="49%" src="https://raw.githubusercontent.com/VarionDev/VarionDev/output/stats.svg" alt="GitHub stats" />
+  <img width="49%" src="https://raw.githubusercontent.com/VarionDev/VarionDev/output/languages.svg" alt="Top languages" />
+  <br/>
+  <img width="99%" src="https://raw.githubusercontent.com/VarionDev/VarionDev/output/activity.svg" alt="Activity in the last 26 weeks" />
   <br/><br/>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VarionDEV/VarionDEV/output/github-contribution-grid-snake-dark.svg">
