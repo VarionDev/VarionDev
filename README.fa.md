@@ -17,21 +17,21 @@
 
 <div dir="rtl">
 
-## <img src="https://api.iconify.design/lucide/brain.svg?color=%23007302" width="24" height="24" align="center" alt="" /> درباره من
+## <img src="https://api.iconify.design/lucide/brain.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> درباره من
 
 **VarionDEV** یک برند شخصی در حوزه فناوری است با تمرکز بر ساخت **نرم‌افزارهای واقعی**، یادگیری **عملی** و تبدیل ایده‌ها به **سیستم‌های کارآمد**.
 
-## <img src="https://api.iconify.design/lucide/target.svg?color=%23007302" width="24" height="24" align="center" alt="" /> حوزه‌های تمرکز
+## <img src="https://api.iconify.design/lucide/target.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> حوزه‌های تمرکز
 
 | حوزه | توضیح |
 | :-- | :-- |
-| <img src="https://api.iconify.design/simple-icons/python.svg?color=%2300b8a9" width="16" height="16" align="center" alt="" /> پایتون | زبان اصلی من |
-| <img src="https://api.iconify.design/lucide/globe.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> توسعه وب | HTML، CSS، JavaScript، Bootstrap و WordPress |
-| <img src="https://api.iconify.design/lucide/settings.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> اتوماسیون | سپردن کارهای تکراری به اسکریپت‌ها |
-| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> هوش مصنوعی | در حال یادگیری و تجربه |
-| <img src="https://api.iconify.design/lucide/puzzle.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> حل مسئله | شکستن ایده‌ها به بخش‌های قابل اجرا |
+| <img src="https://api.iconify.design/simple-icons/python.svg?color=%2300b8a9" width="16" height="16" align="absmiddle" alt="" /> پایتون | زبان اصلی من |
+| <img src="https://api.iconify.design/lucide/globe.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> توسعه وب | HTML، CSS، JavaScript، Bootstrap و WordPress |
+| <img src="https://api.iconify.design/lucide/settings.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> اتوماسیون | سپردن کارهای تکراری به اسکریپت‌ها |
+| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> هوش مصنوعی | در حال یادگیری و تجربه |
+| <img src="https://api.iconify.design/lucide/puzzle.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> حل مسئله | شکستن ایده‌ها به بخش‌های قابل اجرا |
 
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23007302" width="24" height="24" align="center" alt="" /> ابزارها
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> ابزارها
 
 </div>
 
@@ -41,7 +41,7 @@
 
 <div dir="rtl">
 
-## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23007302" width="24" height="24" align="center" alt="" /> فلسفه توسعه
+## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> فلسفه توسعه
 
 - **سیستم‌ها**: مهم‌تر از میان‌برها
 - **کد عملی**: مهم‌تر از کد بی‌نقص
@@ -51,7 +51,7 @@
 
 > پیشرفت ساخته می‌شود، آرزو نمی‌شود.
 
-## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23007302" width="24" height="24" align="center" alt="" /> فعالیت در گیت‌هاب
+## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> فعالیت در گیت‌هاب
 
 </div>
 
@@ -69,7 +69,7 @@
 
 <div dir="rtl">
 
-## <img src="https://api.iconify.design/lucide/handshake.svg?color=%23007302" width="24" height="24" align="center" alt="" /> ارتباط و همکاری
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> ارتباط و همکاری
 
 از ایده‌ها، گزارش مشکلات و پول‌ریکوئست‌ها استقبال می‌کنم.
 
@@ -83,5 +83,5 @@
   <a href="https://t.me/YOUR_ID"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   -->
   <br/><br/>
-  <sub><img src="https://api.iconify.design/lucide/zap.svg?color=%2300b8a9" width="12" height="12" align="center" alt="" /> VARIONDEV · © 2026</sub>
+  <sub><img src="https://api.iconify.design/lucide/zap.svg?color=%2300b8a9" width="12" height="12" align="absmiddle" alt="" /> VARIONDEV · © 2026</sub>
 </div>
