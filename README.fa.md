@@ -23,13 +23,13 @@
 
 ## <img src="https://api.iconify.design/lucide/target.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> حوزه‌های تمرکز
 
-| حوزه | توضیح |
-| :-- | :-- |
-| <img src="https://api.iconify.design/simple-icons/python.svg?color=%2300b8a9" width="16" height="16" align="absmiddle" alt="" /> پایتون | زبان اصلی من |
-| <img src="https://api.iconify.design/lucide/globe.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> توسعه وب | HTML، CSS، JavaScript، Bootstrap و WordPress |
-| <img src="https://api.iconify.design/lucide/settings.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> اتوماسیون | سپردن کارهای تکراری به اسکریپت‌ها |
-| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> هوش مصنوعی | در حال یادگیری و تجربه |
-| <img src="https://api.iconify.design/lucide/puzzle.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> حل مسئله | شکستن ایده‌ها به بخش‌های قابل اجرا |
+| | حوزه | توضیح |
+| :-: | :-- | :-- |
+| <img src="https://api.iconify.design/simple-icons/python.svg?color=%2300b8a9" width="16" height="16" align="absmiddle" alt="" /> | پایتون | زبان اصلی من |
+| <img src="https://api.iconify.design/lucide/globe.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> | توسعه وب | HTML‏، CSS‏، JavaScript‏، Bootstrap و WordPress |
+| <img src="https://api.iconify.design/lucide/settings.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> | اتوماسیون | سپردن کارهای تکراری به اسکریپت‌ها |
+| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> | هوش مصنوعی | در حال یادگیری و تجربه |
+| <img src="https://api.iconify.design/lucide/puzzle.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> | حل مسئله | شکستن ایده‌ها به بخش‌های قابل اجرا |
 
 ## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> ابزارها
 
