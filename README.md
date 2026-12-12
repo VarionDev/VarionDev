@@ -17,21 +17,21 @@
 
 
 
-## <img src="https://api.iconify.design/lucide/brain.svg?color=%23007302" width="24" height="24" align="center" alt="" /> About
+## <img src="https://api.iconify.design/lucide/brain.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> About
 
 **VarionDEV** is a personal tech brand focused on building **real software**, learning by **doing**, and turning ideas into **working systems**.
 
-## <img src="https://api.iconify.design/lucide/target.svg?color=%23007302" width="24" height="24" align="center" alt="" /> Focus Areas
+## <img src="https://api.iconify.design/lucide/target.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> Focus Areas
 
 | Area | What it means here |
 | :-- | :-- |
-| <img src="https://api.iconify.design/simple-icons/python.svg?color=%2300b8a9" width="16" height="16" align="center" alt="" /> Python | My main language |
-| <img src="https://api.iconify.design/lucide/globe.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> Web Development | HTML, CSS, JavaScript, Bootstrap, WordPress |
-| <img src="https://api.iconify.design/lucide/settings.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> Automation | Letting scripts handle repetitive work |
-| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> Artificial Intelligence | Exploring and learning |
-| <img src="https://api.iconify.design/lucide/puzzle.svg?color=%2300b8a9" width="18" height="18" align="center" alt="" /> Problem Solving | Breaking ideas down into working parts |
+| <img src="https://api.iconify.design/simple-icons/python.svg?color=%2300b8a9" width="16" height="16" align="absmiddle" alt="" /> Python | My main language |
+| <img src="https://api.iconify.design/lucide/globe.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> Web Development | HTML, CSS, JavaScript, Bootstrap, WordPress |
+| <img src="https://api.iconify.design/lucide/settings.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> Automation | Letting scripts handle repetitive work |
+| <img src="https://api.iconify.design/lucide/bot.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> Artificial Intelligence | Exploring and learning |
+| <img src="https://api.iconify.design/lucide/puzzle.svg?color=%2300b8a9" width="18" height="18" align="absmiddle" alt="" /> Problem Solving | Breaking ideas down into working parts |
 
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23007302" width="24" height="24" align="center" alt="" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/wrench.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> Tech Stack
 
 
 
@@ -41,7 +41,7 @@
 
 
 
-## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%23007302" width="24" height="24" align="center" alt="" /> Philosophy
+## <img src="https://api.iconify.design/lucide/flask-conical.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> Philosophy
 
 - **Systems**: over shortcuts
 - **Working code**: over perfect code
@@ -51,7 +51,7 @@
 
 > Progress is engineered, not wished for.
 
-## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%23007302" width="24" height="24" align="center" alt="" /> GitHub Activity
+## <img src="https://api.iconify.design/lucide/chart-column.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> GitHub Activity
 
 
 
@@ -69,7 +69,7 @@
 
 
 
-## <img src="https://api.iconify.design/lucide/handshake.svg?color=%23007302" width="24" height="24" align="center" alt="" /> Let's Connect
+## <img src="https://api.iconify.design/lucide/handshake.svg?color=%2300b8a9" width="24" height="24" align="absmiddle" alt="" /> Let's Connect
 
 Ideas, issues, and pull requests are welcome.
 
@@ -83,5 +83,5 @@ Ideas, issues, and pull requests are welcome.
   <a href="https://t.me/YOUR_ID"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
   -->
   <br/><br/>
-  <sub><img src="https://api.iconify.design/lucide/zap.svg?color=%2300b8a9" width="12" height="12" align="center" alt="" /> VARIONDEV · © 2026</sub>
+  <sub><img src="https://api.iconify.design/lucide/zap.svg?color=%2300b8a9" width="12" height="12" align="absmiddle" alt="" /> VARIONDEV · © 2026</sub>
 </div>
